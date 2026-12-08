@@ -1,3 +1,5 @@
+# Output file: $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
+# Output is fully deterministic: the same fixed LINE every run.
 """Houseplant's one-line review of its caretaker.
 
 Writes a single line (at most 199 characters) to
